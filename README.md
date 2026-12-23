@@ -16,11 +16,21 @@
 
 # \## Fonctionnalités réalisées
 
+# \- Affichage des règles du jeu
+
 # \- Tirage d'un nombre entre 1 et 100
 
 # \- Indices « trop grand » / « trop petit »
 
 # \- 10 essais maximum, avec compteur
+
+# \- Affichage du nombre d'essais restants
+
+# \- Signalement des saisies hors limites
+
+
+
+
 
 # 
 
