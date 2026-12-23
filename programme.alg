@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="AFFICHER reste" texte=""/>
+    <description courant="DEBUT_SI" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2lignes="" F2etat="inactif" F2para="" F2defaut=""/>
@@ -21,6 +21,11 @@
         <item algoitem="TANT_QUE ((essai != secret) ET (nbre &lt; 10)) FAIRE" code="15#(essai != secret) ET (nbre &lt; 10)">
             <item algoitem="DEBUT_TANT_QUE" code="16#debuttantque"/>
             <item algoitem="LIRE essai" code="2#essai#pasliste"/>
+            <item algoitem="SI ((essai&lt;1) OU (essai>100)) ALORS" code="6#(essai&lt;1) OU (essai>100)">
+                <item algoitem="DEBUT_SI" code="7#debutsi"/>
+                <item algoitem="AFFICHER &quot;Nombre hors limites&quot;" code="4#Nombre hors limites#1"/>
+                <item algoitem="FIN_SI" code="8#finsi"/>
+            </item>
             <item algoitem="nbre PREND_LA_VALEUR nbre+1" code="5#nbre#nbre+1#pasliste"/>
             <item algoitem="reste PREND_LA_VALEUR 10-nbre" code="5#reste#10-nbre#pasliste"/>
             <item algoitem="AFFICHER &quot;Essais restants : &quot;" code="4#Essais restants : #0"/>
