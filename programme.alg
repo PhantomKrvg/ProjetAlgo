@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="nbre PREND_LA_VALEUR nbre+1" texte=""/>
+    <description courant="AFFICHER &quot;Devine un nombre entre 1 et 100 (10 essais)&quot;" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2lignes="" F2etat="inactif" F2para="" F2defaut=""/>
@@ -16,6 +16,7 @@
         <item algoitem="secret PREND_LA_VALEUR ALGOBOX_ALEA_ENT(1,100)" code="5#secret#ALGOBOX_ALEA_ENT(1,100)#pasliste"/>
         <item algoitem="nbre PREND_LA_VALEUR 0" code="5#nbre#0#pasliste"/>
         <item algoitem="essai PREND_LA_VALEUR 0" code="5#essai#0#pasliste"/>
+        <item algoitem="AFFICHER &quot;Devine un nombre entre 1 et 100 (10 essais)&quot;" code="4#Devine un nombre entre 1 et 100 (10 essais)#1"/>
         <item algoitem="TANT_QUE ((essai != secret) ET (nbre &lt; 10)) FAIRE" code="15#(essai != secret) ET (nbre &lt; 10)">
             <item algoitem="DEBUT_TANT_QUE" code="16#debuttantque"/>
             <item algoitem="LIRE essai" code="2#essai#pasliste"/>
