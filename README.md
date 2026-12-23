@@ -38,3 +38,15 @@
 
 # AlgoBox, Git, GitHub
 
+# 
+
+# \## Ouvrir et exécuter
+
+# 1\. Installer AlgoBox.
+
+# 2\. Ouvrir le fichier src/programme.alg
+
+# 3\. Cliquer sur « Tester Algorithme », puis sur « Lancer Algorithme ».
+
+# 4\. Saisir un nombre entre 1 et 100 à chaque essai.
+
